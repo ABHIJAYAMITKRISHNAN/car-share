@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.mad_project_b066_b006_b004">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MAD_PROJECT_B066_B006_B004">
+        <activity
+            android:name=".circle_background"
+            android:exported="false" />
+        <activity
+            android:name=".activity_icon"
+            android:exported="false" />
+        <activity
+            android:name=".menu_user"
+            android:exported="false" /> <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAcSdq0c-yBiOCktI2X9CcGP-Dhu1tITNM" /> <!-- LoginActivity - App entry point -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Role selection screen -->
+        <activity
+            android:name=".RoleSelectionActivity"
+            android:exported="false" /> <!-- Host screen (for users hosting rides) -->
+        <activity
+            android:name=".HostActivity"
+            android:exported="false" /> <!-- Rider screen (for users finding rides) -->
+        <activity
+            android:name=".RiderActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
